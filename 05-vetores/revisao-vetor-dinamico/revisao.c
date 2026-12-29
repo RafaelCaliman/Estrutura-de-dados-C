@@ -10,14 +10,16 @@ int alocar_vetor(int **v , int *tamanho)
        scanf("%d" , &n);
        if(n != 0){
          if(qtd >= *tamanho){
-           int nova_capacidade = *tamanho *= 2;
+           int nova_capacidade = *tamanho * 2;
            int *temp = realloc(*v, nova_capacidade * sizeof **v);
-           printf("capacidade: %d -> %d\n", *tamanho, nova_capacidade);
+
            if(!temp){
             printf("Realoc falhou\n");
             break;
            }
+           printf("capacidade: %d -> %d\n", *tamanho, nova_capacidade);
            *v = temp;
+            *tamanho = nova_capacidade;
          }
          (*v)[qtd] = n;
          qtd++;
