@@ -1,11 +1,11 @@
 #include <stdio.h>
 #include <stdlib.h>
-            // Para Funções de Exibição/Leitura é interresante usar const no ponteiro do vetor;
+            // Para FunÃ§Ãµes de ExibiÃ§Ã£o/Leitura Ã© interresante usar const no ponteiro do vetor;
 void exibir(const int *vetor , int tamanho){
     for(int i = 0; i < tamanho; i++){
 
         printf("vetor[%d] = %d; &vetor[%d] = %p\n" , i , vetor[i], i, &vetor[i]);
-      // Com a constante qualquer alteração do vetor é barrada (vetor[i]++);
+      // Com a constante qualquer alteraÃ§Ã£o do vetor Ã© barrada (vetor[i]++);
 
     }
 }

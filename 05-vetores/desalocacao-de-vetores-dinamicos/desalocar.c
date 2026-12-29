@@ -29,12 +29,12 @@ if(vh == NULL){
 preencher(vh , tamanho);
 ler_arr(vh , tamanho);
 
-puts("Valores antes da desalocaçao");
+puts("Valores antes da desalocaÃ§ao");
 printf("&vh = %p , vh = %p\n" , &vh , vh);
 
 desalocar(&vh);
 
-puts("Valores depois da desalocaçao");
+puts("Valores depois da desalocaÃ§ao");
 printf("&vh = %p , vh = %p\n" , &vh , vh);
 
 
